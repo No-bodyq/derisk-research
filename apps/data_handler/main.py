@@ -27,6 +27,8 @@ from data_handler.db.schemas import (
 )
 from shared.constants import ProtocolIDs
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 # Create the database tables

@@ -20,6 +20,8 @@ from src.chart_utils import (
     transform_main_chart_data,
 )
 from src.helpers import (
+import utils.transport
+import utils.session
     extract_token_addresses,
     fetch_token_symbols_from_set_of_loan_addresses,
     update_loan_data_with_symbols,
